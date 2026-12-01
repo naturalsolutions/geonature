@@ -9,7 +9,8 @@
 	url = ../Habref-api-module.git
 [submodule "backend/dependencies/Utils-Flask-SQLAlchemy"]
 	path = backend/dependencies/Utils-Flask-SQLAlchemy
-	url = ../Utils-Flask-SQLAlchemy.git
+	url = github.com:bouttier/Utils-Flask-SQLAlchemy
+	branch = fix/fr-numeric-collation
 [submodule "backend/dependencies/TaxHub"]
 	path = backend/dependencies/TaxHub
 	url = ../TaxHub.git
